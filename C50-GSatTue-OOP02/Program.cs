@@ -13,6 +13,8 @@
         //class suitable for comples structures , struct usefull foe simple data
         //struct performance is better as it stored in stack directly and stack is faster than heap
         #endregion
+
+
         #endregion
         static void Main(string[] args)
         {
