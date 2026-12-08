@@ -20,6 +20,23 @@
         //which make code manipulation easier and make maintainance easier 
 
         #endregion
+
+        #region Question 2 
+        //a) Which class is the parent class?
+        //Shipment class
+
+        //b) Which class is the child class? 
+        //ExpressShipment
+
+        //c) What members are inherited by ExpressShipment?
+        //TrackingCode property
+
+        //d) Why is inheritance better than duplicating the same code in multiple classes?
+        //inhance code modularity and maintainablity
+        //instead of rerwiting the same code you write it once 
+        //when you make any change you change once not many times in all classes
+
+        #endregion
         #endregion
         static void Main(string[] args)
         {
