@@ -1,4 +1,6 @@
-﻿namespace C50_GSatTue_OOP02
+﻿using C50_GSatTue_OOP02.Smart_Delivery_Management_System;
+
+namespace C50_GSatTue_OOP02
 {
     internal class Program
     {
@@ -40,7 +42,9 @@
         #endregion
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+
         }
     }
 }
+
+    
