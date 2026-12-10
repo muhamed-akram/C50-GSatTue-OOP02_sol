@@ -9,7 +9,7 @@ namespace C50_GSatTue_OOP02.Smart_Delivery_Management_System
        private string destinationCountry;
        private decimal customFess;
         public InternationalShipment(string trackingcode, string description, decimal weight,
-                                  decimal deliveryFee, decimal customFess, string destinationCountry, DeliveryAddress destination)
+                                  decimal deliveryFee, DeliveryAddress destination, string destinationCountry, decimal customFess)
                                 : base(trackingcode, description, weight, deliveryFee, destination)
         {
              DestinationCountry = destinationCountry;

@@ -9,7 +9,7 @@ namespace C50_GSatTue_OOP02.Smart_Delivery_Management_System
 
         private decimal extraFees;
         public ExpressShipment(string trackingcode, string description, decimal weight,
-                                  decimal deliveryFee,decimal extrafees, DeliveryAddress destination)
+                                  decimal deliveryFee, DeliveryAddress destination, decimal extrafees)
                                 :base(trackingcode, description, weight, deliveryFee, destination)
         {
             ExtraFees = extrafees;

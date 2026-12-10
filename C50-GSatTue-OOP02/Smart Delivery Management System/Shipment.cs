@@ -31,6 +31,8 @@ namespace C50_GSatTue_OOP02.Smart_Delivery_Management_System
             Weight = weight;
             DeliveryFee = deliveryFee;
             Destination = destination;
+
+            
         }
         #endregion
 
