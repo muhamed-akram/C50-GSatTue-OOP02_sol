@@ -92,6 +92,23 @@ namespace C50_GSatTue_OOP02.Smart_Delivery_Management_System
             }
             return false;
         }
+
+        public void PrintAllShipments()
+        {
+            bool flag = false;
+            for (int i = 0; i <size; i++)
+            {
+                if (shipments[i] != null)
+                {
+                    shipments[i].PrintShipment();
+                    Console.WriteLine();
+                    flag = true;
+                }
+            }
+
+            if (!flag)
+                Console.WriteLine("No shipments in this center.");
+        }
         #endregion 
     }
         
