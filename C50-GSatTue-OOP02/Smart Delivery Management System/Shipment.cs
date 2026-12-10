@@ -82,7 +82,7 @@ namespace C50_GSatTue_OOP02.Smart_Delivery_Management_System
 
         }
 
-        public decimal EstimatedCost
+        public virtual decimal EstimatedCost
         {
             get { return DeliveryFee + (Weight * 5); }
         }
